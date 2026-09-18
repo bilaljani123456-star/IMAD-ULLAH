@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A playful random joke generator powered by JokeAPI." />
+  <title>Laugh Lab | Random Joke Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="./" aria-label="Laugh Lab home"><span class="brand-mark">✦</span> Laugh Lab</a>
+      <span class="api-label"><span class="status-dot"></span> Powered by JokeAPI</span>
+    </nav>
+
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Your daily dose of joy</p>
+      <h1 id="page-title">Find your next <em>laugh.</em></h1>
+      <p class="hero-copy">Fresh jokes, fetched just for you. No setup, no punchline spoilers.</p>
+    </section>
+
+    <section class="joke-card" aria-live="polite" aria-atomic="true">
+      <div class="card-topline"><span class="category-pill" id="category">READY WHEN YOU ARE</span><span class="joke-number" id="joke-number"># —</span></div>
+      <div class="joke-content" id="joke-content">
+        <div class="welcome-emoji" aria-hidden="true">😄</div>
+        <p class="joke-text">Click the button to bring a little joy into your day.</p>
+      </div>
+      <div class="card-actions">
+        <button class="secondary-button" id="copy-button" type="button" disabled><span aria-hidden="true">▣</span> Copy joke</button>
+        <button class="primary-button" id="joke-button" type="button"><span aria-hidden="true">✦</span> Tell me a joke</button>
+      </div>
+      <p class="error-message" id="error-message" role="alert" hidden>We couldn't fetch a joke right now. Please try again.</p>
+    </section>
+
+    <p class="tip"><span aria-hidden="true">☼</span> Pro tip: The best jokes are better shared.</p>
+    <footer>Made for smiles <span aria-hidden="true">♥</span> · <a href="https://jokeapi.dev/" target="_blank" rel="noreferrer">JokeAPI</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status">Joke copied!</div>
+  <script src="script.js"></script>
+</body>
+</html>
